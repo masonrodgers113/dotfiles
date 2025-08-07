@@ -1,0 +1,2 @@
+0 2 * * * /Users/masonrodgers/dotfiles/bin/backup.sh >/dev/null 2>&1
+
